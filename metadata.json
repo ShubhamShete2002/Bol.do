@@ -1,0 +1,10 @@
+{
+  "name": "Bol.Do",
+  "description": "Voice-first AI assistant that brings your everyday deliveries and services into one natural conversation. Everything you need. Just ask.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
