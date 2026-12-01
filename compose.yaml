@@ -1,0 +1,9 @@
+services:
+  bol-do:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bol-do
+    ports:
+      - "8080:80"
+    restart: unless-stopped
